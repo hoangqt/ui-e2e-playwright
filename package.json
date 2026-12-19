@@ -5,7 +5,10 @@
   "scripts": {
     "test": "bunx playwright test",
     "test:ui": "bunx playwright test --ui",
-    "allure": "bunx allure-commandline serve allure-results"
+    "allure": "bunx allure-commandline serve allure-results",
+    "check": "bun check",
+    "format": "bun fmt .",
+    "format:check": "bun fmt --check ."
   },
   "keywords": [],
   "author": "Hoang Tran",
@@ -16,7 +19,6 @@
     "@faker-js/faker": "^9.9.0",
     "@playwright/test": "^1.56.1",
     "allure-playwright": "^3.4.2",
-    "prettier": "^3.6.2",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
   }
