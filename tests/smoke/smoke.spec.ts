@@ -99,14 +99,13 @@ test.describe("Smoke testing", () => {
     expect(await checkoutComplete.isCheckoutCompletePageVisible()).toBe(true);
   });
 
-  test("@accessibility should have accessibility violations", async ({
+  test("@accessibility should have no WCAG A/AA violations", async ({
     page,
   }) => {
     // Check against wcag2a and wcag21aa rules
     const accessibilityResults = await new AxeBuilder({ page })
       .withTags(["wcag2a", "wcag21aa"])
       .analyze();
-    // This page is not WCAG compliant so expect violations to be greater than 0
-    expect(accessibilityResults.violations.length).toBeGreaterThan(0);
+    expect(accessibilityResults.violations).toHaveLength(0);
   });
 });

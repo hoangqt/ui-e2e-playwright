@@ -1,7 +1,7 @@
 ![logrono](logrono.png)
 
-*Blessed are you, pilgrim, because you have discovered that the true path begins
-when it ends -- The Pilgrim Beatitudes*
+_Blessed are you, pilgrim, because you have discovered that the true path begins
+when it ends -- The Pilgrim Beatitudes_
 
 ## Summary
 
@@ -18,6 +18,7 @@ will be in Allure format.
 bun install
 bunx playwright install-deps
 ```
+
 - Then install the browsers
 
 ```console
